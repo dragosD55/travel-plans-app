@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Travel plans for Android</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#151515,#f1f1f1);--mut:light-dark(#5d5d5d,#a9a9a9);--soft:light-dark(#f4f4f4,#1c1c1c);--line:light-dark(#dcdcdc,#333);--red:#d8001c;--ok:#1d7a3a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--red);color:#fff;padding:16px 0}.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header .wrap{display:flex;align-items:center;gap:12px}h1{font-size:26px;line-height:1.1;margin:0;flex:1}
+h2{font-size:22px;margin:28px 0 8px}h3{font-size:17px;margin:16px 0 4px}
+.lang{display:inline-flex;border:2px solid rgba(255,255,255,.85);border-radius:999px;overflow:hidden}
+.lang button{min-width:44px;min-height:40px;border:0;background:transparent;color:#fff;font:700 14px system-ui;cursor:pointer}.lang button.on{background:#fff;color:var(--red)}
+.card{background:var(--soft);border-radius:14px;padding:14px 16px;margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;border-radius:10px;background:var(--red);color:#fff;font-weight:600;padding:8px 18px;text-decoration:none}
+.mut{color:var(--mut);font-size:14px}code{background:light-dark(#e9e9e9,#262626);padding:1px 5px;border-radius:4px;word-break:break-all;font-size:13px}
+ol,ul{padding-left:22px}li{margin:4px 0}footer{padding:28px 0;color:var(--mut);font-size:13px}
+[data-l]{display:none}html[lang=ro] [data-l=ro],html[lang=en] [data-l=en]{display:revert}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>Travel plans</h1>
+<div class="lang" role="group" aria-label="Language"><button type="button" data-set="ro">RO</button><button type="button" data-set="en">EN</button></div></div></header>
+<main class="wrap">
+
+<div class="card">
+<p data-l="en">Plan a family trip day by day and follow it on the phone while you travel: what is next, when to leave, what is still to tick. <b>Everything stays on your phone.</b> No account, no server, no ads.</p>
+<p data-l="ro">Planifici o călătorie în familie zi cu zi și o urmărești pe telefon cât ești pe drum: ce urmează, când să pleci, ce mai e de bifat. <b>Totul stă pe telefonul tău.</b> Fără cont, fără server, fără reclame.</p>
+<p id="dl"><a class="btn" id="apk" href="https://github.com/dragosD55/travel-plans-app/releases/latest"><span data-l="en">Download for Android</span><span data-l="ro">Descarcă pentru Android</span></a></p>
+<p class="mut" id="ver"></p>
+</div>
+
+<h2 data-l="en">Install</h2><h2 data-l="ro">Instalare</h2>
+<ol data-l="en">
+<li>Tap <b>Download for Android</b> and open the downloaded <code>.apk</code> file.</li>
+<li>Android asks to allow installing apps from your browser or Files: allow it for this install.</li>
+<li>Play Protect may say the app is unknown, because it is not from Google Play. Tap <b>More details → Install anyway</b>.</li>
+<li>Open <b>Travel plans</b>. Tap <b>+ New trip</b>, or <b>Import file</b> if someone sent you a trip.</li>
+</ol>
+<ol data-l="ro">
+<li>Apasă <b>Descarcă pentru Android</b> și deschide fișierul <code>.apk</code> descărcat.</li>
+<li>Android îți cere voie să instalezi aplicații din browser sau din Fișiere: dă-i voie pentru instalarea asta.</li>
+<li>Play Protect poate spune că aplicația e necunoscută, pentru că nu vine din Google Play. Apasă <b>Mai multe detalii → Instalează oricum</b>.</li>
+<li>Deschide <b>Travel plans</b>. Apasă <b>+ Călătorie nouă</b>, sau <b>Importă fișier</b> dacă ți-a trimis cineva o călătorie.</li>
+</ol>
+
+<h2 data-l="en">Updates</h2><h2 data-l="ro">Versiuni noi</h2>
+<p data-l="en">When a new version is out, the app shows a card on the trip list. Download it here and install it over the old one: trips and ticks stay. Turn this off in Settings → New versions.</p>
+<p data-l="ro">Când apare o versiune nouă, aplicația îți arată un card pe lista de călătorii. O descarci de aici și o instalezi peste cea veche: călătoriile și bifele rămân. Se poate opri la Setări → Versiuni noi.</p>
+
+<h2 data-l="en">Quick guide</h2><h2 data-l="ro">Ghid scurt</h2>
+<div data-l="en">
+<h3>1. Make the trip</h3><p>+ New trip: city, dates, flights, hotels, who travels. Fixed plans (tickets, tables) go in the same form.</p>
+<h3>2. Get the guide from an AI</h3><p>On the trip, tap <b>Prepare the guide with an AI</b>: answer a few questions, copy the ready prompt into any AI chat, paste the answer back. The app checks it and shows a preview before anything is saved.</p>
+<h3>3. Getting ready</h3><p>The list to tick before you leave, by moment (a week before, the day before, on the way). An optional reminder comes the evening before.</p>
+<h3>4. On the trip</h3><p><b>Now</b> shows what is next and when to leave, with weather and, where available, live departures. Tick places as you go; the day re-plans itself. The flight card estimates the landing even offline.</p>
+<h3>5. After the trip</h3><p><b>How it went</b>: stars, your top places, image cards to share, a PDF keepsake.</p>
+<h3>Travelling with others</h3><p>On the trip, <b>Download the trip file</b> and send it; the other phone imports it with <b>Import file</b>.</p>
+<h3>Changing phones</h3><p>Trip list → <b>Full copy</b> → save the file. On the new phone: Full copy → choose the file. Trips come back with all ticks.</p>
+</div>
+<div data-l="ro">
+<h3>1. Faci călătoria</h3><p>+ Călătorie nouă: orașul, datele, zborurile, hotelurile, cine merge. Planurile fixe (bilete, mese rezervate) intră în același formular.</p>
+<h3>2. Iei ghidul de la un AI</h3><p>Pe călătorie, apasă <b>Pregătește ghidul cu un AI</b>: răspunzi la câteva întrebări, copiezi promptul gata făcut în orice chat AI și lipești răspunsul înapoi. Aplicația îl verifică și îți arată o previzualizare înainte să salveze ceva.</p>
+<h3>3. Pregătire</h3><p>Lista de bifat înainte de plecare, pe momente (cu o săptămână înainte, cu o zi înainte, pe drum). Un memento opțional vine cu o seară înainte.</p>
+<h3>4. În călătorie</h3><p><b>Acum</b> îți arată ce urmează și când să pleci, cu vremea și, unde există, plecările live. Bifezi locurile pe măsură ce le vezi, iar ziua se replanifică singură. Cardul de zbor estimează aterizarea chiar și fără internet.</p>
+<h3>5. După călătorie</h3><p><b>Cum a fost</b>: stele, topul vostru, imagini de distribuit, un PDF amintire.</p>
+<h3>Călătorești cu alții</h3><p>Pe călătorie, <b>Descarcă fișierul călătoriei</b> și trimite-l; celălalt telefon îl importă cu <b>Importă fișier</b>.</p>
+<h3>Schimbi telefonul</h3><p>Lista de călătorii → <b>Copie completă</b> → salvezi fișierul. Pe telefonul nou: Copie completă → alegi fișierul. Călătoriile revin cu toate bifele.</p>
+</div>
+
+<h2 data-l="en">Privacy and security</h2><h2 data-l="ro">Confidențialitate și securitate</h2>
+<ul data-l="en">
+<li>Trips, ticks and choices are stored only in the app on your phone. They are not in cloud backups.</li>
+<li>Permissions: internet (weather, live departures, finding a city, the new-version check) and, only if you turn on the reminder, notifications.</li>
+<li>Nothing about you or your trips is sent anywhere unless you share a file yourself.</li>
+<li>Every APK is signed with the same key. Certificate SHA-256: <code>F6:C1:62:D2:D2:BB:D9:9B:F2:0D:E7:F1:28:6F:39:C8:A4:76:53:B2:F0:C1:9E:7E:FD:45:9B:E3:77:0C:AC:41</code>. The SHA-256 of each APK file is in its release notes.</li>
+</ul>
+<ul data-l="ro">
+<li>Călătoriile, bifele și alegerile stau doar în aplicație, pe telefonul tău. Nu intră în backup-urile din cloud.</li>
+<li>Permisiuni: internet (vreme, plecări live, căutarea orașului, verificarea versiunii noi) și, doar dacă pornești memento-ul, notificări.</li>
+<li>Nu se trimite nimic despre tine sau călătoriile tale, decât dacă trimiți tu un fișier.</li>
+<li>Fiecare APK e semnat cu aceeași cheie. SHA-256 al certificatului: <code>F6:C1:62:D2:D2:BB:D9:9B:F2:0D:E7:F1:28:6F:39:C8:A4:76:53:B2:F0:C1:9E:7E:FD:45:9B:E3:77:0C:AC:41</code>. SHA-256 al fiecărui fișier APK e în notele versiunii.</li>
+</ul>
+</main>
+<footer class="wrap"><span data-l="en">Travel plans · <a href="https://github.com/dragosD55/travel-plans-app/releases">all versions</a></span><span data-l="ro">Travel plans · <a href="https://github.com/dragosD55/travel-plans-app/releases">toate versiunile</a></span></footer>
+<script src="page.js"></script>
+</body>
+</html>
