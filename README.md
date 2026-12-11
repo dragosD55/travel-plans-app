@@ -16,7 +16,9 @@ The family trip planner that re-plans the day for you—an on-device, offline-fi
 * **On-Device & Built-In Update Alerts:** Trips and ticks stay locally on your phone. The app checks once a day for a newer release and displays an in-app card when an update is ready.
 
 ---
-
+## What's Next
+* **Planned:** Built-in maps and optional Google Drive sync across devices.
+* **Exploring:** Trip photos, home screen widgets, and email booking imports.
 ## About This Repository
 This repository hosts distribution files only (the app's source code is private):
 * **GitHub Pages (`RO`/`EN`):** Download page, Play Protect install steps, update guide, and full user walkthrough.
