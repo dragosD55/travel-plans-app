@@ -7,18 +7,36 @@
 <meta name="referrer" content="no-referrer">
 <title>Travel plans for Android</title>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#151515,#f1f1f1);--mut:light-dark(#5d5d5d,#a9a9a9);--soft:light-dark(#f4f4f4,#1c1c1c);--line:light-dark(#dcdcdc,#333);--red:#d8001c;--ok:#1d7a3a}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-header{background:var(--red);color:#fff;padding:16px 0}.wrap{max-width:760px;margin:0 auto;padding:0 16px}
-header .wrap{display:flex;align-items:center;gap:12px}h1{font-size:26px;line-height:1.1;margin:0;flex:1}
-h2{font-size:22px;margin:28px 0 8px}h3{font-size:17px;margin:16px 0 4px}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#151515,#f1f1f1);--mut:light-dark(#5d5d5d,#a9a9a9);--soft:light-dark(#f6f6f6,#1a1a1a);--line:light-dark(#e2e2e2,#2c2c2c);--red:#d8001c;--link:light-dark(#b80018,#ff6b7d)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--link);text-underline-offset:2px}
+header{background:var(--red);color:#fff;padding:16px 0}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header .wrap{display:flex;align-items:center;gap:12px}
+h1{font-size:26px;line-height:1.1;margin:0;flex:1}
+h2{font-size:21px;margin:30px 0 10px}
+h3{font-size:16px;margin:0 0 4px}
 .lang{display:inline-flex;border:2px solid rgba(255,255,255,.85);border-radius:999px;overflow:hidden}
-.lang button{min-width:44px;min-height:40px;border:0;background:transparent;color:#fff;font:700 14px system-ui;cursor:pointer}.lang button.on{background:#fff;color:var(--red)}
-.card{background:var(--soft);border-radius:14px;padding:14px 16px;margin-top:12px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;border-radius:10px;background:var(--red);color:#fff;font-weight:600;padding:8px 18px;text-decoration:none}
-.mut{color:var(--mut);font-size:14px}code{background:light-dark(#e9e9e9,#262626);padding:1px 5px;border-radius:4px;word-break:break-all;font-size:13px}
-ol,ul{padding-left:22px}li{margin:4px 0}footer{padding:28px 0;color:var(--mut);font-size:13px}
-[data-l]{display:none}html[lang=ro] [data-l=ro],html[lang=en] [data-l=en]{display:revert}
+.lang button{min-width:44px;min-height:40px;border:0;background:transparent;color:#fff;font:700 14px system-ui;cursor:pointer}
+.lang button.on{background:#fff;color:var(--red)}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:16px}
+.card p:first-child{margin-top:0}
+#dl{margin:14px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;border-radius:10px;background:var(--red);color:#fff;font-weight:600;padding:10px 20px;text-decoration:none}
+.btn:active{opacity:.9}
+.mut{color:var(--mut);font-size:13px}
+#ver{margin:10px 0 0;overflow-wrap:anywhere;line-height:1.45}
+code{background:light-dark(#e9e9e9,#262626);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere;font-size:13px}
+ol,ul{padding-left:22px;margin:8px 0}
+li{margin:6px 0}
+.steps{display:grid;gap:10px;margin-top:10px}
+.step{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.step p{margin:0;font-size:15px}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin-top:10px}
+footer{border-top:1px solid var(--line);margin-top:32px;padding:20px 0 28px;color:var(--mut);font-size:13px}
+[data-l]{display:none}
+html[lang=ro] [data-l=ro],html[lang=en] [data-l=en]{display:revert}
 </style>
 </head>
 <body>
@@ -53,22 +71,30 @@ ol,ul{padding-left:22px}li{margin:4px 0}footer{padding:28px 0;color:var(--mut);f
 
 <h2 data-l="en">Quick guide</h2><h2 data-l="ro">Ghid scurt</h2>
 <div data-l="en">
-<h3>1. Make the trip</h3><p>+ New trip: city, dates, flights, hotels, who travels. Fixed plans (tickets, tables) go in the same form.</p>
-<h3>2. Get the guide from an AI</h3><p>On the trip, tap <b>Prepare the guide with an AI</b>: answer a few questions, copy the ready prompt into any AI chat, paste the answer back. The app checks it and shows a preview before anything is saved.</p>
-<h3>3. Getting ready</h3><p>The list to tick before you leave, by moment (a week before, the day before, on the way). An optional reminder comes the evening before.</p>
-<h3>4. On the trip</h3><p><b>Now</b> shows what is next and when to leave, with weather and, where available, live departures. Tick places as you go; the day re-plans itself. The flight card estimates the landing even offline.</p>
-<h3>5. After the trip</h3><p><b>How it went</b>: stars, your top places, image cards to share, a PDF keepsake.</p>
-<h3>Travelling with others</h3><p>On the trip, <b>Download the trip file</b> and send it; the other phone imports it with <b>Import file</b>.</p>
-<h3>Changing phones</h3><p>Trip list → <b>Full copy</b> → save the file. On the new phone: Full copy → choose the file. Trips come back with all ticks.</p>
+<div class="steps">
+<div class="step"><h3>1. Make the trip</h3><p>+ New trip: city, dates, flights, hotels, who travels. Fixed plans (tickets, tables) go in the same form.</p></div>
+<div class="step"><h3>2. Get the guide from an AI</h3><p>On the trip, tap <b>Prepare the guide with an AI</b>: answer a few questions, copy the ready prompt into any AI chat, paste the answer back. The app checks it and shows a preview before anything is saved.</p></div>
+<div class="step"><h3>3. Getting ready</h3><p>The list to tick before you leave, by moment (a week before, the day before, on the way). An optional reminder comes the evening before.</p></div>
+<div class="step"><h3>4. On the trip</h3><p><b>Now</b> shows what is next and when to leave, with weather and, where available, live departures. Tick places as you go; the day re-plans itself. The flight card estimates the landing even offline.</p></div>
+<div class="step"><h3>5. After the trip</h3><p><b>How it went</b>: stars, your top places, image cards to share, a PDF keepsake.</p></div>
+</div>
+<div class="split">
+<div class="step"><h3>Travelling with others</h3><p>On the trip, <b>Download the trip file</b> and send it; the other phone imports it with <b>Import file</b>.</p></div>
+<div class="step"><h3>Changing phones</h3><p>Trip list → <b>Full copy</b> → save the file. On the new phone: Full copy → choose the file. Trips come back with all ticks.</p></div>
+</div>
 </div>
 <div data-l="ro">
-<h3>1. Faci călătoria</h3><p>+ Călătorie nouă: orașul, datele, zborurile, hotelurile, cine merge. Planurile fixe (bilete, mese rezervate) intră în același formular.</p>
-<h3>2. Iei ghidul de la un AI</h3><p>Pe călătorie, apasă <b>Pregătește ghidul cu un AI</b>: răspunzi la câteva întrebări, copiezi promptul gata făcut în orice chat AI și lipești răspunsul înapoi. Aplicația îl verifică și îți arată o previzualizare înainte să salveze ceva.</p>
-<h3>3. Pregătire</h3><p>Lista de bifat înainte de plecare, pe momente (cu o săptămână înainte, cu o zi înainte, pe drum). Un memento opțional vine cu o seară înainte.</p>
-<h3>4. În călătorie</h3><p><b>Acum</b> îți arată ce urmează și când să pleci, cu vremea și, unde există, plecările live. Bifezi locurile pe măsură ce le vezi, iar ziua se replanifică singură. Cardul de zbor estimează aterizarea chiar și fără internet.</p>
-<h3>5. După călătorie</h3><p><b>Cum a fost</b>: stele, topul vostru, imagini de distribuit, un PDF amintire.</p>
-<h3>Călătorești cu alții</h3><p>Pe călătorie, <b>Descarcă fișierul călătoriei</b> și trimite-l; celălalt telefon îl importă cu <b>Importă fișier</b>.</p>
-<h3>Schimbi telefonul</h3><p>Lista de călătorii → <b>Copie completă</b> → salvezi fișierul. Pe telefonul nou: Copie completă → alegi fișierul. Călătoriile revin cu toate bifele.</p>
+<div class="steps">
+<div class="step"><h3>1. Faci călătoria</h3><p>+ Călătorie nouă: orașul, datele, zborurile, hotelurile, cine merge. Planurile fixe (bilete, mese rezervate) intră în același formular.</p></div>
+<div class="step"><h3>2. Iei ghidul de la un AI</h3><p>Pe călătorie, apasă <b>Pregătește ghidul cu un AI</b>: răspunzi la câteva întrebări, copiezi promptul gata făcut în orice chat AI și lipești răspunsul înapoi. Aplicația îl verifică și îți arată o previzualizare înainte să salveze ceva.</p></div>
+<div class="step"><h3>3. Pregătire</h3><p>Lista de bifat înainte de plecare, pe momente (cu o săptămână înainte, cu o zi înainte, pe drum). Un memento opțional vine cu o seară înainte.</p></div>
+<div class="step"><h3>4. În călătorie</h3><p><b>Acum</b> îți arată ce urmează și când să pleci, cu vremea și, unde există, plecările live. Bifezi locurile pe măsură ce le vezi, iar ziua se replanifică singură. Cardul de zbor estimează aterizarea chiar și fără internet.</p></div>
+<div class="step"><h3>5. După călătorie</h3><p><b>Cum a fost</b>: stele, topul vostru, imagini de distribuit, un PDF amintire.</p></div>
+</div>
+<div class="split">
+<div class="step"><h3>Călătorești cu alții</h3><p>Pe călătorie, <b>Descarcă fișierul călătoriei</b> și trimite-l; celălalt telefon îl importă cu <b>Importă fișier</b>.</p></div>
+<div class="step"><h3>Schimbi telefonul</h3><p>Lista de călătorii → <b>Copie completă</b> → salvezi fișierul. Pe telefonul nou: Copie completă → alegi fișierul. Călătoriile revin cu toate bifele.</p></div>
+</div>
 </div>
 
 <h2 data-l="en">Feedback</h2><h2 data-l="ro">Păreri și buguri</h2>
