@@ -1,12 +1,29 @@
-# Travel plans for Android
+# Travel Plans for Android
 
-Download page and signed APK releases of **Travel plans**, a family trip planner that runs entirely on the phone.
+An offline-first family trip planner that runs entirely on your phone—no accounts, no cloud servers, and no ads.
 
-- Download and guide (RO/EN): https://dragosd55.github.io/travel-plans-app/
-- All versions: [Releases](https://github.com/dragosD55/travel-plans-app/releases)
+👉 **[Download & Full Guide (RO / EN)](https://dragosd55.github.io/travel-plans-app/)**  
+📦 **[All APK Releases & Checksums](../../releases)**
 
-This repository holds only the download page, the released APK files with their checksums, and `latest.json`
-(the newest version number, read once a day by the app to show a "new version" card). The app's source code is not here.
+---
 
-Signing certificate SHA-256:
-`F6:C1:62:D2:D2:BB:D9:9B:F2:0D:E7:F1:28:6F:39:C8:A4:76:53:B2:F0:C1:9E:7E:FD:45:9B:E3:77:0C:AC:41`
+## What It Does
+* **AI-Assisted Planning:** Answer a few trip prompts, copy the generated prompt into any AI chat, and paste the itinerary back with a full preview before saving.
+* **Smart Pre-Trip Checklists:** Time-bucketed packing and prep tasks (a week before, the day before, on the way) with optional evening-before reminders.
+* **Live "Now" View:** Shows what is next and when to leave—with weather, live departures where available, automatic day re-planning as you tick places off, and offline flight landing estimates.
+* **Easy Sharing & Keepsakes:** Share trips directly via exportable trip files (`Import file`), and wrap up with ratings, shareable image cards, and a PDF keepsake.
+* **Private & Built-In Update Alerts:** Everything stays locally on your device. The app checks once a day for a newer release and displays an in-app card when an update is ready.
+
+---
+
+## About This Repository
+This repository hosts distribution files only (the app's source code is private):
+* **GitHub Pages (`RO`/`EN`):** Download page, Play Protect install steps, update guide, and full user walkthrough.
+* **[Releases](../../releases):** Signed `.apk` builds paired with individual file SHA-256 checksums.
+* **`latest.json`:** Lightweight version metadata read once daily by the app to trigger the in-app update card.
+
+## Signing Certificate (SHA-256)
+Official releases are signed with the same certificate so Android can verify authenticity and update in place without losing saved trips:
+
+```text
+F6:C1:62:D2:D2:BB:D9:9B:F2:0D:E7:F1:28:6F:39:C8:A4:76:53:B2:F0:C1:9E:7E:FD:45:9B:E3:77:0C:AC:41
