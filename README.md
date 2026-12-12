@@ -24,6 +24,9 @@ This repository hosts distribution files only (the app's source code is private)
 * **GitHub Pages (`RO`/`EN`):** Download page, Play Protect install steps, update guide, and full user walkthrough.
 * **[Releases](../../releases):** Signed `.apk` builds paired with individual file SHA-256 checksums.
 * **`latest.json`:** Lightweight version metadata read once daily by the app to trigger the in-app update card.
+## License
+* **Travel Plans APK:** Copyright © 2026 Dragos Decu. All rights reserved. Free to download and install for personal use; redistribution or modification of the APK is not permitted.
+* **Download Page (`index.html`, `page.js`):** Available for reuse under the terms in [`LICENSE`](LICENSE).
 
 ## Signing Certificate (SHA-256)
 Official releases are signed with the same certificate so Android can verify authenticity and update in place without losing saved trips:
