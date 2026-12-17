@@ -34,6 +34,17 @@ li{margin:6px 0}
 .step{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 .step p{margin:0;font-size:15px}
 .split{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin-top:10px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:10px}
+.feat div{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.feat p{margin:0;font-size:15px}.feat .new{display:inline-block;background:var(--red);color:#fff;border-radius:999px;font-size:11px;font-weight:700;padding:1px 8px;margin-left:6px;vertical-align:2px}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;margin-top:10px;-webkit-overflow-scrolling:touch}
+.gal figure{flex:0 0 220px;margin:0;scroll-snap-align:start}
+.gal img{width:220px;height:auto;display:block;border-radius:18px;border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.12);background:var(--soft)}
+.gal figcaption{font-size:13px;color:var(--mut);margin-top:6px;line-height:1.35}
+.gal.cards figure{flex-basis:200px}.gal.cards img{width:200px;border-radius:10px}
+html[lang=ro] .gal[data-l=ro],html[lang=en] .gal[data-l=en]{display:flex}
+html[lang=ro] .feat[data-l=ro],html[lang=en] .feat[data-l=en]{display:grid}
+.hint{color:var(--mut);font-size:13px;margin:4px 0 0}
 footer{border-top:1px solid var(--line);margin-top:32px;padding:20px 0 28px;color:var(--mut);font-size:13px}
 [data-l]{display:none}
 html[lang=ro] [data-l=ro],html[lang=en] [data-l=en]{display:revert}
@@ -49,6 +60,67 @@ html[lang=ro] [data-l=ro],html[lang=en] [data-l=en]{display:revert}
 <p data-l="ro">Planificatorul de călătorii în familie care îți replanifică ziua. Alegi locurile, iar aplicația calculează ordinea, drumul, prânzul și programul de vizitare, direct pe telefon. <b>Totul stă pe telefonul tău.</b> Fără cont, fără server, fără reclame.</p>
 <p id="dl"><a class="btn" id="apk" href="https://github.com/dragosD55/travel-plans-app/releases/latest"><span data-l="en">Download for Android</span><span data-l="ro">Descarcă pentru Android</span></a></p>
 <p class="mut" id="ver"></p>
+</div>
+
+
+<h2 data-l="en">What it does</h2><h2 data-l="ro">Ce face</h2>
+<div class="feat" data-l="en">
+<div><h3>Plans the day for you</h3><p>Pick the places you want to see. The app orders them, adds lunch, checks opening hours and re-plans the day when you fall behind.</p></div>
+<div><h3>Always knows what is next</h3><p>The Now screen shows the next step, when to leave and how to get there, with live departures where the city offers them.</p></div>
+<div><h3>Bookings from email<span class="new">new</span></h3><p>Share a flight, hotel, train or concert confirmation into the app. It reads it on the phone, finds the right trip and keeps the ticket next to its step, even offline.</p></div>
+<div><h3>Photos and how it went</h3><p>Add photos to the places you visited. At the end, rate them as a family and see the trip in numbers.</p></div>
+<div><h3>Share cards</h3><p>Turn the trip into ready-made picture cards for WhatsApp or Instagram: collage, top 3 places, place of the day.</p></div>
+<div><h3>A guide from any AI</h3><p>The app writes the prompt for you. Paste the AI's answer back and the trip fills with sights, food and transit tips.</p></div>
+</div>
+<div class="feat" data-l="ro">
+<div><h3>Îți planifică ziua</h3><p>Alegi locurile pe care vrei să le vezi. Aplicația le pune în ordine, adaugă prânzul, verifică programul și replanifică ziua când rămâi în urmă.</p></div>
+<div><h3>Știe mereu ce urmează</h3><p>Ecranul Acum arată pasul următor, când pleci și cum ajungi, cu plecări live unde orașul le oferă.</p></div>
+<div><h3>Rezervări din e-mail<span class="new">nou</span></h3><p>Trimiți în aplicație confirmarea de zbor, hotel, tren sau concert. O citește pe telefon, găsește călătoria potrivită și păstrează biletul lângă pasul lui, chiar și fără internet.</p></div>
+<div><h3>Poze și „Cum a fost”</h3><p>Adaugi poze la locurile vizitate. La final le notați în familie și vedeți călătoria în cifre.</p></div>
+<div><h3>Carduri de share</h3><p>Transformi călătoria în imagini gata făcute pentru WhatsApp sau Instagram: colaj, top 3 locuri, locul zilei.</p></div>
+<div><h3>Ghid de la orice AI</h3><p>Aplicația scrie textul pentru AI. Lipești răspunsul înapoi și călătoria se umple cu atracții, mâncare și sfaturi de transport.</p></div>
+</div>
+
+<h2 data-l="en">Screenshots</h2><h2 data-l="ro">Imagini din aplicație</h2>
+<p class="hint" data-l="en">Swipe sideways. All the data in the pictures is made up.</p><p class="hint" data-l="ro">Glisează în lateral. Toate datele din imagini sunt inventate.</p>
+<div class="gal" data-l="en" aria-label="Screenshots">
+<figure><img src="img/en/02-now.jpg" width="540" height="1170" loading="lazy" alt="The Now screen: the next step, how long until it starts and what comes after."><figcaption>The Now screen: the next step, how long until it starts and what comes after.</figcaption></figure>
+<figure><img src="img/en/03-day-plan.jpg" width="540" height="1170" loading="lazy" alt="The plan for each day, with weather, transit between places and ticks as you go."><figcaption>The plan for each day, with weather, transit between places and ticks as you go.</figcaption></figure>
+<figure><img src="img/en/04-getting-around.jpg" width="540" height="1170" loading="lazy" alt="Routes: airport, hotel and every trip across town, with the lines to take."><figcaption>Routes: airport, hotel and every trip across town, with the lines to take.</figcaption></figure>
+<figure><img src="img/en/05-sights.jpg" width="540" height="1170" loading="lazy" alt="Sights from the guide: filter by open, for kids, free or must-see."><figcaption>Sights from the guide: filter by open, for kids, free or must-see.</figcaption></figure>
+<figure><img src="img/en/11-booking-preview.jpg" width="540" height="1170" loading="lazy" alt="New: bookings from email or PDF, read on the phone and checked before they are added."><figcaption>New: bookings from email or PDF, read on the phone and checked before they are added.</figcaption></figure>
+<figure><img src="img/en/09-trip-photos.jpg" width="540" height="1170" loading="lazy" alt="Photos for each place you visited, meal and hotel, kept on the phone."><figcaption>Photos for each place you visited, meal and hotel, kept on the phone.</figcaption></figure>
+<figure><img src="img/en/08-how-it-went.jpg" width="540" height="1170" loading="lazy" alt="How it went: the trip in numbers when you are back home."><figcaption>How it went: the trip in numbers when you are back home.</figcaption></figure>
+<figure><img src="img/en/08b-ratings.jpg" width="540" height="1170" loading="lazy" alt="Your top: one score per place for the whole family."><figcaption>Your top: one score per place for the whole family.</figcaption></figure>
+<figure><img src="img/en/01-trips.jpg" width="540" height="1170" loading="lazy" alt="All your trips on one list: upcoming, under way and past."><figcaption>All your trips on one list: upcoming, under way and past.</figcaption></figure>
+<figure><img src="img/en/07-new-trip.jpg" width="540" height="1170" loading="lazy" alt="A new trip in three steps: city, how you get there, when."><figcaption>A new trip in three steps: city, how you get there, when.</figcaption></figure>
+<figure><img src="img/en/06-trip-info.jpg" width="540" height="1170" loading="lazy" alt="Trip info: flights, hotel, who is going and the checklist before you leave."><figcaption>Trip info: flights, hotel, who is going and the checklist before you leave.</figcaption></figure>
+</div>
+<div class="gal" data-l="ro" aria-label="Imagini din aplicație">
+<figure><img src="img/ro/02-now.jpg" width="540" height="1170" loading="lazy" alt="Ecranul Acum: următorul pas, cât mai e până la el și ce urmează."><figcaption>Ecranul Acum: următorul pas, cât mai e până la el și ce urmează.</figcaption></figure>
+<figure><img src="img/ro/03-day-plan.jpg" width="540" height="1170" loading="lazy" alt="Planul fiecărei zile, cu vremea, drumul între locuri și bife pe parcurs."><figcaption>Planul fiecărei zile, cu vremea, drumul între locuri și bife pe parcurs.</figcaption></figure>
+<figure><img src="img/ro/04-getting-around.jpg" width="540" height="1170" loading="lazy" alt="Drumuri: aeroport, hotel și fiecare drum prin oraș, cu liniile de luat."><figcaption>Drumuri: aeroport, hotel și fiecare drum prin oraș, cu liniile de luat.</figcaption></figure>
+<figure><img src="img/ro/05-sights.jpg" width="540" height="1170" loading="lazy" alt="Atracțiile din ghid: filtrezi după deschise, pentru copii, gratuite sau de neratat."><figcaption>Atracțiile din ghid: filtrezi după deschise, pentru copii, gratuite sau de neratat.</figcaption></figure>
+<figure><img src="img/ro/11-booking-preview.jpg" width="540" height="1170" loading="lazy" alt="Nou: rezervări din e-mail sau PDF, citite pe telefon și verificate înainte să fie adăugate."><figcaption>Nou: rezervări din e-mail sau PDF, citite pe telefon și verificate înainte să fie adăugate.</figcaption></figure>
+<figure><img src="img/ro/09-trip-photos.jpg" width="540" height="1170" loading="lazy" alt="Poze pentru fiecare loc vizitat, masă și hotel, păstrate pe telefon."><figcaption>Poze pentru fiecare loc vizitat, masă și hotel, păstrate pe telefon.</figcaption></figure>
+<figure><img src="img/ro/08-how-it-went.jpg" width="540" height="1170" loading="lazy" alt="Cum a fost: călătoria în cifre, când ajungi acasă."><figcaption>Cum a fost: călătoria în cifre, când ajungi acasă.</figcaption></figure>
+<figure><img src="img/ro/08b-ratings.jpg" width="540" height="1170" loading="lazy" alt="Topul vostru: o notă pe loc, pentru toată familia."><figcaption>Topul vostru: o notă pe loc, pentru toată familia.</figcaption></figure>
+<figure><img src="img/ro/01-trips.jpg" width="540" height="1170" loading="lazy" alt="Toate călătoriile pe o listă: viitoare, în desfășurare și trecute."><figcaption>Toate călătoriile pe o listă: viitoare, în desfășurare și trecute.</figcaption></figure>
+<figure><img src="img/ro/07-new-trip.jpg" width="540" height="1170" loading="lazy" alt="O călătorie nouă în trei pași: orașul, cum ajungi, când."><figcaption>O călătorie nouă în trei pași: orașul, cum ajungi, când.</figcaption></figure>
+<figure><img src="img/ro/06-trip-info.jpg" width="540" height="1170" loading="lazy" alt="Info: zboruri, hotel, cine merge și lista de bifat înainte de plecare."><figcaption>Info: zboruri, hotel, cine merge și lista de bifat înainte de plecare.</figcaption></figure>
+</div>
+
+<h2 data-l="en">Cards to share</h2><h2 data-l="ro">Carduri de share</h2>
+<p class="hint" data-l="en">Made on the phone from your own photos, 1080×1350, ready for Instagram or WhatsApp.</p><p class="hint" data-l="ro">Făcute pe telefon din pozele tale, 1080×1350, gata pentru Instagram sau WhatsApp.</p>
+<div class="gal cards" data-l="en">
+<figure><img src="img/en/card-colaj.jpg" width="640" height="800" loading="lazy" alt="Photo collage"><figcaption>Photo collage</figcaption></figure>
+<figure><img src="img/en/card-top.jpg" width="640" height="800" loading="lazy" alt="Top 3 places"><figcaption>Top 3 places</figcaption></figure>
+<figure><img src="img/en/card-day.jpg" width="640" height="800" loading="lazy" alt="Place of the day"><figcaption>Place of the day</figcaption></figure>
+</div>
+<div class="gal cards" data-l="ro">
+<figure><img src="img/ro/card-colaj.jpg" width="640" height="800" loading="lazy" alt="Colaj de poze"><figcaption>Colaj de poze</figcaption></figure>
+<figure><img src="img/ro/card-top.jpg" width="640" height="800" loading="lazy" alt="Top 3 locuri"><figcaption>Top 3 locuri</figcaption></figure>
+<figure><img src="img/ro/card-day.jpg" width="640" height="800" loading="lazy" alt="Locul zilei"><figcaption>Locul zilei</figcaption></figure>
 </div>
 
 <h2 data-l="en">Install</h2><h2 data-l="ro">Instalare</h2>
