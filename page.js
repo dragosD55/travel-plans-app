@@ -36,8 +36,10 @@
     .then(r => (r.ok ? r.json() : null))
     .then(j => {
       if (!j || !/^\d{1,3}\.\d{1,3}\.\d{1,3}$/.test(j.version) || !/^[0-9a-f]{64}$/.test(j.sha256 || "")) return;
-      const want = `https://github.com/dragosD55/travel-plans-app/releases/download/v${j.version}/travel-plans-${j.version}.apk`;
-      if (j.apk !== want) return;
+      const path = `/travel-plans-app/releases/download/v${j.version}/travel-plans-${j.version}.apk`;
+      const want = `https://github.com/solocrew-app${path}`;
+      // the repo moved from dragosD55 on Dec 18 2026: latest.json may still name the old owner until the next release rewrites it
+      if (j.apk !== want && j.apk !== `https://github.com/dragosD55${path}`) return;
       document.getElementById("apk").href = want;
       release = { version: j.version, sha256: j.sha256 };
       renderVer();

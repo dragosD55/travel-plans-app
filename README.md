@@ -2,7 +2,7 @@
 
 The family trip planner that re-plans the day for you—an on-device, offline-first Android app with no accounts, no cloud servers, and no ads.
 
-👉 **[Download & Full Guide (RO / EN)](https://dragosd55.github.io/travel-plans-app/)**  
+👉 **[Download & Full Guide (RO / EN)](https://solocrew-app.github.io/travel-plans-app/)**  
 📦 **[All APK Releases & Checksums](../../releases)**
 
 ---
